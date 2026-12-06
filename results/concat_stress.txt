@@ -1,0 +1,12 @@
+concat_stress: 300 blocks per (E,F) pattern, rng seed 7
+  E   F  2E+F min_flips  ok fail silent
+  4   0     8        28  300   0   0
+  3   2     8        33  300   0   0
+  2   4     8        38  300   0   0
+  1   6     8        43  300   0   0
+  0   8     8        48  300   0   0
+  4   1     9        34    2 298   0
+  5   0    10        35    0 300   0
+  0   9     9        54    0 300   0
+  3   3     9        39    2 298   0
+no silent miscorrections; every in-bound pattern recovered

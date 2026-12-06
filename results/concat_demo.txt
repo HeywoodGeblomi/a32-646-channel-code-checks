@@ -1,0 +1,20 @@
+msg syms [144, 405, 459, 374, 493, 473, 16, 54, 104, 216, 259, 54, 492, 281, 144, 100, 202, 437, 377, 18, 36, 72, 144, 289]
+parity [367, 404, 297, 0, 468, 391, 112, 22]
+total flips 40 erasures [9, 21]
+2 4856F316 4846F3D6 3 random flips 459 459 3 ok
+5 522E2376 C62EE376 5 random flips 473 473 5 ok
+9 9A21DBC4 98A1FFC7 6 flips toward codeword #3 216 None 6 erasure
+14 16967358 D7B47340 7 flips toward codeword #10 144 10 5 WRONG
+17 0AEDEC22 0BACEC32 4 random flips 437 437 4 ok
+21 A2D6E530 E296E322 6 flips toward codeword #0 72 None 6 erasure
+26 1A90ED6C 1E44ED48 7 flips toward codeword #23 297 23 5 WRONG
+30 9E23AE28 BEA3AE28 2 random flips 112 112 2 ok
+recovered b'Heywood 646 code demo!!!!!!' True
+errs 4 eras 0 raw flips 28 +up to 5/each other success 40 /40
+errs 3 eras 2 raw flips 33 +up to 5/each other success 40 /40
+errs 2 eras 4 raw flips 38 +up to 5/each other success 40 /40
+errs 1 eras 6 raw flips 43 +up to 5/each other success 40 /40
+errs 0 eras 8 raw flips 48 +up to 5/each other success 40 /40
+errs 4 eras 1 raw flips 34 +up to 5/each other success 0 /40
+errs 5 eras 0 raw flips 35 +up to 5/each other success 0 /40
+errs 0 eras 9 raw flips 54 +up to 5/each other success 0 /40

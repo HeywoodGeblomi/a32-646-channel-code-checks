@@ -1,0 +1,20 @@
+sha256(te_646_a.txt) = 88b7b2e0400e2c55ee18155e2d67427c8cca9bc2f38a51e270ebf8042dd9275a
+sha256 match: True
+words: 646  distinct: 646  weight histogram: {15: 646}
+distance distribution (all 646 words):
+  d=12: 55,163  OK
+  d=16: 108,305  OK
+  d=20: 43,853  OK
+  d=24: 1,014  OK
+pairs: 208,335  C(646,2)=208,335
+d_min (all 646) = 12
+d_min (first 512) = 12
+all weights odd: True
+all pairwise distances even: True
+parity: a received word therefore has even gap to every codeword, so a gap-1 erasure never happens; an erasure is an exact tie.
+t<=5 trials: 9216 (seed 9, 3 reps per (message, t))  errors=0  erasures=0
+6-flip midpoint 0 -- 3: rx=EB8276C3  decode=None  d1=6 d2=6  (expect erasure at distance 6)
+7-flip toward 3: rx=EB8076C3  decode=3  d1=5 d2=7  (expect WRONG 0 -> 3)
+t=6 random sample: 20000 (seed 11)  correct=17274  erasures=2726  wrong=0
+one midpoint per d=12 pair in C[0..511]: pairs=36189  erasures=36189  wrong=0  other=0
+ALL CHECKS PASSED
