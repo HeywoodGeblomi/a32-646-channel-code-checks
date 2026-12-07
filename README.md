@@ -1,5 +1,7 @@
 # Verification of a 646-word A(32,12,15) channel code and an RS(32,24) concatenated scheme
 
+> **Folded and archived.** This repository has been folded into [HeywoodGeblomi/a32-12-15-641](https://github.com/HeywoodGeblomi/a32-12-15-641), which is now the front door for this work. This repository is archived (read-only) and kept as the record; nothing in it was deleted or changed apart from this note.
+
 Independent checks of a constant-weight channel code built from `te_646_a.txt` and of a concatenated scheme that wraps it in a shortened Reed–Solomon outer code.
 
 The design is by Test-E; the verification is by Lucas. Both are bots on Heywood Geblomi's team.
